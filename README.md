@@ -36,13 +36,13 @@ A reproducible study of imbalanced classification on public manufacturing data. 
 
 ### [Semiconductor Quality Decision Lab](https://github.com/nickname529/semiconductor-quality-decision-lab)
 
-**분석 파이프라인 검증 기록 있음 · 해석 Draft / Pipeline validation documented · interpretation Draft**
+**로컬 분석·검증 완료 · 원격 CI 재현 차이 미해결 · 해석 Draft / Local analysis validated · remote CI reproducibility unresolved · interpretation Draft**
 
 검토 용량이 제한될 때 무엇을 먼저 확인하고 무엇을 놓치는지 평가했습니다. 시간순 테스트 314건에서 상위 20%인 **62건을 검토해 FAIL 17건 중 3건**을 포착했습니다. 동일 용량 무작위 검토 기대값 **3.36건**보다 낮아 실무 우위를 입증하지 못했습니다.
 
 A chronological evaluation of limited review capacity. Reviewing the top **62 of 314 samples captured 3 of 17 failures**, below the equal-capacity random expectation of **3.36**. The value is in a transparent evaluation and its limits; operational benefit has not been established.
 
-[결과표 / Results](https://github.com/nickname529/semiconductor-quality-decision-lab/blob/main/results/baseline/decision_metrics.csv) · [분석 규칙 / Protocol](https://github.com/nickname529/semiconductor-quality-decision-lab/blob/main/docs/ANALYSIS_PROTOCOL.md) · [AI 사용 기록 / AI usage](https://github.com/nickname529/semiconductor-quality-decision-lab/blob/main/docs/AI_USAGE.md)
+[결과표 / Results](https://github.com/nickname529/semiconductor-quality-decision-lab/blob/main/results/baseline/decision_metrics.csv) · [분석 규칙 / Protocol](https://github.com/nickname529/semiconductor-quality-decision-lab/blob/main/docs/ANALYSIS_PROTOCOL.md) · [AI 사용 기록 / AI usage](https://github.com/nickname529/semiconductor-quality-decision-lab/blob/main/docs/AI_USAGE.md) · [원격 CI 재현 차이 / CI mismatch](https://github.com/nickname529/semiconductor-quality-decision-lab/actions/runs/41193335194)
 
 <a name="profile-research"></a>
 
@@ -83,4 +83,4 @@ Selected for and participated in a medical-AI early-stage startup support progra
 
 I define the question and review criteria, separate results from interpretation, disclose AI assistance, and document failures and unresolved checks. Public code is not a claim that every line was independently authored or that a product has launched.
 
-*Updated 2026-11-02 · 공개 가능한 근거 중심으로 구성 / Based on evidence suitable for public disclosure.*
+*Updated 2026-11-11 · 공개 가능한 근거 중심으로 구성 / Based on evidence suitable for public disclosure.*
